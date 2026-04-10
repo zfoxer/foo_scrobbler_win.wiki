@@ -24,8 +24,6 @@ More detailed configuration and technical documentation are available in the mai
 
 To verify that the component loaded correctly, open the foobar2000 console window from the menu bar: **View → Console**. The console will show that Foo Scrobbler (foo_scrobbler_win) is loaded and will display runtime logging output while scrobbling to Last.fm.
 
-If you use antivirus or third-party security software, it may incorrectly flag the component. In this case, add an exception or temporarily disable the security software to allow the component to load.
-
 Finally, authenticate with your Last.fm account using the menu entry:
 
 **Playback → Last.fm → Authenticate**
