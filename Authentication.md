@@ -1,4 +1,3 @@
-# Foo Scrobbler for Windows
 
 ## Last.fm Authentication Guide
 
