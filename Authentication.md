@@ -1,6 +1,4 @@
 
-## Last.fm Authentication Guide
-
 Foo Scrobbler for Windows (foo_scrobbler_win) must be authenticated with the Last.fm website once before scrobbling can begin.
 
 First, open the main foobar2000 menu and select **Playback → Last.fm → Authenticate**.

@@ -2,5 +2,5 @@
 
 - [Home](Home)
 - [Installation](Installation)
-- [Authentication](LFM_Auth)
+- [Authentication](Authentication)
 - [Compilation](Compilation)

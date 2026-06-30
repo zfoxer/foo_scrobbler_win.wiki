@@ -1,6 +1,4 @@
 
-## Installation Guide
-
 Foo Scrobbler for Windows (foo_scrobbler_win) is installed locally in foobar2000 by following the steps below.
 
 First, open the settings panel from the menu bar: **File → <span style="color:red;">[1]</span> Preferences → <span style="color:red;">[2]</span> Components**, or press **Control + P**. You will see the Components section.
