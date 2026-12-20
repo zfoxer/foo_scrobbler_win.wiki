@@ -15,15 +15,15 @@ After foobar2000 restarts, return to the Components section. You should now see 
 
 The component preferences can be found under:
 
-**File → Preferences → Advanced → Tools → Foo Scrobbler**
+**File → Preferences → Tools → Foo Scrobbler**
 
 More detailed configuration and technical documentation are available in the main wiki pages.
 
 To verify that the component loaded correctly, open the foobar2000 console window from the menu bar: **View → Console**. The console will show that Foo Scrobbler (foo_scrobbler) is loaded and will display runtime logging output while scrobbling to Last.fm.
 
-Finally, authenticate with your Last.fm account using the menu entry:
+Finally, authenticate with your Last.fm account from Settings:
 
-**Playback → Last.fm → Authenticate**
+**File → Preferences → Tools → Foo Scrobbler → Services**
 
 [Last.fm Authentication Guide](https://github.com/zfoxer/foo_scrobbler_win/wiki/LFM_Auth).
 
