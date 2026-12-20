@@ -1,5 +1,5 @@
 
-Foo Scrobbler for Windows (foo_scrobbler_win) is installed locally in foobar2000 by following the steps below.
+Foo Scrobbler for Windows (foo_scrobbler) is installed locally in foobar2000 by following the steps below.
 
 First, open the settings panel from the menu bar: **File → <span style="color:red;">[1]</span> Preferences → <span style="color:red;">[2]</span> Components**, or press **Control + P**. You will see the Components section.
 
@@ -19,7 +19,7 @@ The component preferences can be found under:
 
 More detailed configuration and technical documentation are available in the main wiki pages.
 
-To verify that the component loaded correctly, open the foobar2000 console window from the menu bar: **View → Console**. The console will show that Foo Scrobbler (foo_scrobbler_win) is loaded and will display runtime logging output while scrobbling to Last.fm.
+To verify that the component loaded correctly, open the foobar2000 console window from the menu bar: **View → Console**. The console will show that Foo Scrobbler (foo_scrobbler) is loaded and will display runtime logging output while scrobbling to Last.fm.
 
 Finally, authenticate with your Last.fm account using the menu entry:
 
